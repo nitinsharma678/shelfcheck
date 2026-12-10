@@ -1,0 +1,6 @@
+{
+  "name": "ShelfCheck - Hyperlocal Store & Inventory SaaS",
+  "description": "Hyperlocal SaaS platform for neighborhood stores with interactive map, live inventory monitoring, WebRTC AI camera scanner, and Spring Boot 3 enterprise architecture.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-family: var(--font-sans);
+    max-width: 100%;
+    min-height: 100dvh;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Instant tap response & smooth scrolling across touch devices */
+button,
+a,
+select,
+input {
+  touch-action: manipulation;
+}
+
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+/* Ensure Leaflet Map never overflows screen width on small phones */
+.leaflet-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  z-index: 1;
+}
+
+/* =========================================================
+   RESPONSIVE MEDIA QUERIES (Mobile, Tablet & Laptop)
+   ========================================================= */
+
+/* Mobile Devices (Phones up to 640px) */
+@media (max-width: 640px) {
+  /* Prevent iOS/Android auto-zoom when tapping input fields */
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  /* Keep Leaflet zoom controls compact on small screens */
+  .leaflet-control-zoom a {
+    width: 30px !important;
+    height: 30px !important;
+    line-height: 28px !important;
+    font-size: 15px !important;
+  }
+}
+
+/* Tablets & Small Laptops (641px to 1024px) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .max-w-7xl {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
