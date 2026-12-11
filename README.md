@@ -1,4 +1,9 @@
 # 🏪 ShelfCheck — Hyperlocal Store Inventory & Instant Order SaaS
+🌐 **Live Web App:** [https://shelfcheck-in.vercel.app](https://shelfcheck-in.vercel.app)  
+⚙️ **Backend API:** [https://shelfcheck-backend.onrender.com](https://shelfcheck-backend.onrender.com)
+
+> **Note:** The backend runs on Render's free tier, so the very first request after inactivity typically takes ~20–30 seconds to wake up the server.
+
 
 **ShelfCheck** is a full-stack hyperlocal retail and neighborhood inventory platform that connects local store owners (Vendors) with nearby shoppers (Customers) in real time. Vendors can digitize stock via OCR bill scanning, toggle store availability live, and fulfill direct neighborhood orders, while customers discover open stores sorted by GPS distance.
 
